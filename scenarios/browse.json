@@ -1,0 +1,12 @@
+{
+  "start_url": { "url": "https://www.worldmonitor.app/" },
+  "actions": [
+    { "step_id": "load-data", "action": "wait_for_timeout", "duration_ms": 8000 },
+    { "step_id": "settle", "action": "wait_for_timeout", "duration_ms": 4000 }
+  ],
+  "capture": {
+    "at_end": ["dom", "url", "storage", "screenshot"],
+    "events": ["console", "page-errors"],
+    "network": { "request_body": true, "response_body": false, "header_values": false }
+  }
+}
