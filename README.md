@@ -2,7 +2,7 @@
 
 Reverse engineering the public front end of <https://www.worldmonitor.app/> with
 [REA](https://github.com/morluto/rea), using the same loop as
-[`docs/rea-walkthrough`](../docs/rea-walkthrough/README.md).
+[`docs/rea-walkthrough`](https://github.com/jamesmkfoo23/claude-agentos/blob/ccr-cfb4ab51-n5ea3j/docs/rea-walkthrough/README.md) in claude-agentos.
 
 ## Status: blocked on network access
 
